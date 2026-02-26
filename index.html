@@ -1,0 +1,167 @@
+
+‏<!DOCTYPE html>
+
+‏<html class="dark" lang="en"><head>
+‏<meta charset="utf-8"/>
+‏<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+‏<title>AI Studio: Tailored Experience</title>
+‏<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+‏<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+‏<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+‏<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+‏<script id="tailwind-config">
+‏        tailwind.config = {
+‏            darkMode: "class",
+‏            theme: {
+‏                extend: {
+‏                    colors: {
+‏                        "primary": "#14b84b",
+‏                        "background-light": "#f6f8f6",
+‏                        "background-dark": "#112116",
+                    },
+‏                    fontFamily: {
+‏                        "display": ["Space Grotesk", "sans-serif"]
+                    },
+‏                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+‏    </script>
+‏<style>
+‏        body {
+‏            font-family: 'Space Grotesk', sans-serif;
+‏            -webkit-tap-highlight-color: transparent;
+        }
+‏        .hide-scrollbar::-webkit-scrollbar {
+‏            display: none;
+        }
+‏    </style>
+‏<style>
+‏    body {
+‏      min-height: max(884px, 100dvh);
+    }
+‏  </style>
+‏  </head>
+‏<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+‏<!-- Header -->
+‏<header class="flex items-center justify-between px-6 pt-12 pb-4 bg-background-light dark:bg-background-dark sticky top-0 z-50">
+‏<button class="flex items-center justify-center size-10 rounded-full bg-slate-200/50 dark:bg-slate-800/50">
+‏<span class="material-symbols-outlined text-2xl">arrow_back</span>
+‏</button>
+‏<h1 class="text-xl font-bold tracking-tight">AI Design Studio</h1>
+‏<button class="flex items-center justify-center size-10 rounded-full bg-slate-200/50 dark:bg-slate-800/50">
+‏<span class="material-symbols-outlined text-2xl">share</span>
+‏</button>
+‏</header>
+‏<main class="flex-1 overflow-y-auto hide-scrollbar pb-32">
+‏<!-- Virtual Model Preview Section -->
+‏<div class="relative px-4 mb-8">
+‏<div class="aspect-[3/4] w-full rounded-xl overflow-hidden bg-slate-100 dark:bg-slate-900 relative border border-slate-200 dark:border-slate-800">
+‏<img class="w-full h-full object-cover opacity-90 mix-blend-luminosity" data-alt="A 3/4 view of a luxury virtual fashion mannequin" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCWeOQ4EyL9FLJpqpjBFcsERYTxVYUmx_J_xkf95a5uG6cLd22Yui0A2JiUkl1PbGcJwX9Mf5-UqI2kBtzcx14SMrd12NXGmko_48h7AWRzYQFbMPmhROKp6lf-KW2kT-w7ewW95QKRzz8xdZ6ErQFs3nSVrBzaih-IaW7gWCQgjfQsW2e4tjBcY06QqNjNghamihWKg7UZplLlRQPGxPU5FImdthB1lzr1SWO9jr6mk4EB-eU0mUmpw88lGtfZ8N0hwT9C1vOdYw"/>
+‏<!-- Floating Action Buttons -->
+‏<div class="absolute bottom-6 left-1/2 -translate-x-1/2 flex gap-3 w-full px-6 max-w-sm">
+‏<button class="flex-1 flex items-center justify-center gap-2 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md py-3 px-4 rounded-lg shadow-xl border border-slate-200 dark:border-slate-700">
+‏<span class="material-symbols-outlined text-primary text-xl">palette</span>
+‏<span class="text-xs font-bold uppercase tracking-wider">Swap Pattern</span>
+‏</button>
+‏<button class="flex-1 flex items-center justify-center gap-2 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md py-3 px-4 rounded-lg shadow-xl border border-slate-200 dark:border-slate-700">
+‏<span class="material-symbols-outlined text-primary text-xl">texture</span>
+‏<span class="text-xs font-bold uppercase tracking-wider">Change Fabric</span>
+‏</button>
+‏</div>
+‏</div>
+‏</div>
+‏<!-- Fabric Selection Quick Bar -->
+‏<div class="px-6 mb-8">
+‏<h3 class="text-sm font-bold uppercase tracking-widest text-slate-500 dark:text-slate-400 mb-4">Selected Material</h3>
+‏<div class="flex gap-4 overflow-x-auto hide-scrollbar">
+‏<button class="flex-shrink-0 flex flex-col items-center gap-2">
+‏<div class="size-16 rounded-full border-2 border-primary p-1">
+‏<div class="w-full h-full rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center overflow-hidden">
+‏<img class="w-full h-full object-cover" data-alt="Linen fabric texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ99n5e2cUMo-FuWBcR_8FmUNx9dPs-BLUEscjidk-UDTwBbvtLxxjUtVI99Z2GtWzX70XLZodCaM5ZSifuZIT7vOXj6hQvhm6udqbZ7jP8xfLIACgV9RnEB27Wblx9IUch8snVHMVZMtSndxg_L1GKEVvilZjkmO3_-mlRDrqW7PLg0IKvp4BB1BwRbqmZAV5-crpTLSxkSNzkyNfRJSLpJeL0mLfIAszbpjqTy4bqHHQxPnQImEmr-HxipDLlj8hPYp9CcA2DQ"/>
+‏</div>
+‏</div>
+‏<span class="text-xs font-medium">Linen</span>
+‏</button>
+‏<button class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+‏<div class="size-16 rounded-full border-2 border-transparent p-1">
+‏<div class="w-full h-full rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center overflow-hidden">
+‏<img class="w-full h-full object-cover" data-alt="Silk fabric texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCn1vBevm33wbZD3oQpaKFvZwZcaU1qIv0TpWSAPCL63ZdL0ktFetrVQTvWPiCJ899oheXup9YBWpoFyTUw2TAnDAEBGTZJ3ofaRO63WKMm4etYaGFaawl85wT9YcwFHMbkv8QLZxE9qT2-gNzBFxowZMgXsNzP-D-YPOpD2EkjmzKhtgQXFQW4Q_jXrgj2Hl97zrDMvbwsSEYGv7Q2XKm9Fj1dH20lhliZ9inO3TW2FhtslraqxBmLgX5fm7GMOGVVmnDpmOIF5g"/>
+‏</div>
+‏</div>
+‏<span class="text-xs font-medium">Silk</span>
+‏</button>
+‏<button class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+‏<div class="size-16 rounded-full border-2 border-transparent p-1">
+‏<div class="w-full h-full rounded-full bg-slate-200 dark:bg-slate-800 flex items-center justify-center overflow-hidden">
+‏<img class="w-full h-full object-cover" data-alt="Organic cotton fabric texture" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgBROY4L8uzSbfhD5ii7Q1nEk00FAvDoNfHMphpYvhOgsTXXjTciCy5OSBN3u_7mh3-qCEMMoIAV1R0lVgnXFnfJyUoijLiM2h7AAxePu67ZNuqE64U7InZdZrI_t3wiAfsKXqTMRWmaNdpSQ6SzWRRahhk6anagNPHA1frfAD69M_XDbZAmaWFeHXJyqXhTeh-6PSnO7yRM_skwqUGUvDGO6-ZTTEm6_RYFj09S4rxu9AeqkBuhKxBSt3ryeQh7clcN8JmNb_DQ"/>
+‏</div>
+‏</div>
+‏<span class="text-xs font-medium">Organic Cotton</span>
+‏</button>
+‏</div>
+‏</div>
+‏<!-- Exact Measurements Section -->
+‏<div class="px-6 mb-12">
+‏<div class="bg-slate-100 dark:bg-slate-900/50 rounded-xl p-6 border border-slate-200 dark:border-slate-800">
+‏<div class="flex items-center justify-between mb-6">
+‏<h3 class="text-lg font-bold">Exact Measurements</h3>
+‏<span class="material-symbols-outlined text-primary">straighten</span>
+‏</div>
+‏<div class="flex gap-8 items-center">
+‏<!-- Human Silhouette -->
+‏<div class="w-24 h-48 flex-shrink-0 relative opacity-40">
+‏<svg class="w-full h-full fill-current text-slate-400 dark:text-slate-600" viewbox="0 0 100 200">
+‏<path d="M50,10c5,0,9,4,9,9s-4,9-9,9s-9-4-9-9S45,10,50,10z M30,40c10-5,30-5,40,0c5,10,5,30,5,50c0,20-5,50-10,70 c-2,10-5,25-5,35h-20c0-10-3-25-5-35c-5-20-10-50-10-70C25,70,25,50,30,40z"></path>
+‏</svg>
+‏<!-- Markers -->
+‏<div class="absolute top-[25%] left-0 w-full border-t border-primary/50 border-dashed"></div>
+‏<div class="absolute top-[45%] left-0 w-full border-t border-primary/50 border-dashed"></div>
+‏<div class="absolute top-[60%] left-0 w-full border-t border-primary/50 border-dashed"></div>
+‏</div>
+‏<!-- Input Fields -->
+‏<div class="flex-1 space-y-4">
+‏<div class="space-y-1">
+‏<label class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Bust (cm)</label>
+‏<input class="w-full bg-background-light dark:bg-background-dark border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:ring-primary focus:border-primary" placeholder="88" type="number"/>
+‏</div>
+‏<div class="space-y-1">
+‏<label class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Waist (cm)</label>
+‏<input class="w-full bg-background-light dark:bg-background-dark border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:ring-primary focus:border-primary" placeholder="64" type="number"/>
+‏</div>
+‏<div class="space-y-1">
+‏<label class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Hips (cm)</label>
+‏<input class="w-full bg-background-light dark:bg-background-dark border-slate-200 dark:border-slate-700 rounded-lg text-sm focus:ring-primary focus:border-primary" placeholder="92" type="number"/>
+‏</div>
+‏</div>
+‏</div>
+‏</div>
+‏</div>
+‏</main>
+‏<!-- Bottom Action Button -->
+‏<div class="fixed bottom-24 left-0 w-full px-6 z-40">
+‏<button class="w-full h-14 bg-primary text-background-dark font-bold rounded-xl shadow-lg shadow-primary/20 flex items-center justify-center gap-2">
+‏<span>Proceed to Checkout</span>
+‏<span class="material-symbols-outlined">arrow_forward</span>
+‏</button>
+‏</div>
+‏<!-- Bottom Navigation Bar -->
+‏<nav class="fixed bottom-0 left-0 w-full bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-xl border-t border-slate-200 dark:border-slate-800 px-6 pb-8 pt-3 flex justify-between items-center z-50">
+‏<a class="flex flex-col items-center gap-1 text-primary" href="#">
+‏<span class="material-symbols-outlined fill-[1]">auto_awesome</span>
+‏<span class="text-[10px] font-medium">Studio</span>
+‏</a>
+‏<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+‏<span class="material-symbols-outlined">checkroom</span>
+‏<span class="text-[10px] font-medium">Wardrobe</span>
+‏</a>
+‏<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+‏<span class="material-symbols-outlined">eco</span>
+‏<span class="text-[10px] font-medium">Eco</span>
+‏</a>
+‏<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+‏<span class="material-symbols-outlined">person</span>
+‏<span class="text-[10px] font-medium">Profile</span>
+‏</a>
+‏</nav>
+‏</body></html>
